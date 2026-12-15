@@ -1,0 +1,11 @@
+package com.fraud_detection.transactionservice.repository;
+
+import com.fraud_detection.transactionservice.entity.Transaction;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface TransactionRepository extends JpaRepository<Transaction, String> {
+
+    List<Transaction> findBySenderAccountNumberOrderByCreatedAtDesc(String accountNumber);
+}

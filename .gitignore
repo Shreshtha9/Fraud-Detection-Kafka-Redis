@@ -1,0 +1,10 @@
+target/
+.idea/
+*.iml
+.postman/
+postman/
+.vscode/
+*.log
+.env
+HELP.md
+.DS_Store
